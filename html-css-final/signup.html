@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="bg-[#F7F7F8]">
+    <header class="pt-5 px-5 bg-[#F7F7F8] mb-[50px] font-[family-name:Be_Vietnam_Pro]">
+        <a href="#" class="flex justify-center items-center bg-[#FF9500] text-white gap-[28px] h-[40px] rounded-[8px]">
+            <h3>Free Courses 🌟 Sale Ends Soon, Get It Now</h3>
+            <span>
+                <svg width="17" height="15" viewBox="0 0 17 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M-3.14722e-07 7.20002C-3.36449e-07 6.70297 0.402943 6.30002 0.9 6.30002L13.6655 6.30002L8.6762 1.54877C8.31791 1.20426 8.30674 0.634519 8.65125 0.276225C8.99576 -0.0820698 9.5655 -0.0932412 9.9238 0.251273L16.5238 6.55127C16.7003 6.72096 16.8 6.95521 16.8 7.20002C16.8 7.44484 16.7003 7.67909 16.5238 7.84877L9.9238 14.1488C9.5655 14.4933 8.99576 14.4821 8.65125 14.1238C8.30674 13.7655 8.31791 13.1958 8.6762 12.8513L13.6655 8.10002L0.9 8.10002C0.402943 8.10002 -2.92995e-07 7.69708 -3.14722e-07 7.20002Z"
+                        fill-rule="evenodd" clip-rule="evenodd" fill="white" />
+                </svg>
+
+            </span>
+        </a>
+
+        <div class="flex gap-[15px] mt-[30px] justify-between items-center">
+            <div class="flex gap-[30px] min-[1024px]:ml-[80px] items-center">
+                <div>
+                    <a href="#" class="shrink-0" aria-label="Home">
+                        <svg width="54" height="54" viewBox="0 0 54 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="54" height="54" rx="8" fill="#FF9500" />
+                            <path
+                                d="M11.168 43.6667L22.0013 32.8334H32.8346V22.0001L43.668 32.8334L32.8346 43.6667H11.168Z"
+                                fill="white" />
+                            <path
+                                d="M11.168 22.0001L22.0013 32.8334V22.0001H32.8346L43.668 11.1667H22.0013L11.168 22.0001Z"
+                                fill="white" />
+                        </svg>
+                    </a>
+                </div>
+                <ul class="hidden min-[1024px]:flex gap-[20px] text-[14px]">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Courses</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="flex gap-[15px] min-[1024px]:mr-[80px]">
+                <button type="button" class="">Sign Up</button>
+                <button type="button" class="w-[100px] h-[45px] bg-[#FF9500] text-white rounded-[8px]">Login</button>
+            </div>
+        </div>
+
+    </header>
+
+
+    <main class="bg-[#F7F7F8] py-8 font-[family-name:Be_Vietnam_Pro]">
+        <div class="mx-auto grid w-[calc(100%_-_33px)] max-w-[540px] items-center gap-[50px]
+                    min-[1024px]:w-[calc(100%_-_48px)] min-[1024px]:max-w-[1279px] min-[1024px]:grid-cols-[minmax(0,1fr)_540px] min-[1024px]:gap-[80px]
+                    min-[1700px]:max-w-[1589px] min-[1700px]:grid-cols-[minmax(0,1fr)_660px] min-[1700px]:gap-[100px]">
+            <section class="grid min-w-0 gap-[30px] rounded-[10px] bg-white p-[30px]
+                            min-[1024px]:gap-[40px] min-[1024px]:p-[40px]
+                            min-[1700px]:gap-[50px] min-[1700px]:rounded-[12px] min-[1700px]:p-[50px]">
+                <div class="grid gap-[8px] text-center min-[1700px]:gap-[12px]">
+                    <h1 class="text-[28px] font-semibold text-[#262626]
+                               min-[1024px]:text-[38px] 
+                               min-[1700px]:text-[48px]">Sign Up</h1>
+                    <p class="text-[14px] text-[#4C4C4D]
+                              min-[1024px]:text-[16px] 
+                              min-[1700px]:text-[18px]">Create an account to unlock
+                        exclusive features.</p>
+                </div>
+                <form action="">
+                    <div class="grid gap-[10px] min-[1700px]:gap-[14px]">
+                        <label for="full-name" class="text-[14px] font-medium text-[#262626]
+                                                     min-[1024px]:text-[16px] 
+                                                     min-[1700px]:text-[18px]">Full
+                            Name</label>
+                        <input type="text" id="full-name" placeholder="Enter your Name"
+                            class="h-[61px] w-full min-w-0 rounded-[8px] border border-[#F1F1F3] bg-[#FCFCFD] px-[19px] text-[14px] text-[#262626] placeholder:text-[#656567]
+                                      min-[1024px]:h-[64px] min-[1024px]:text-[16px] 
+                                      min-[1700px]:h-[75px] min-[1700px]:rounded-[10px] min-[1700px]:px-[23px] min-[1700px]:text-[18px]">
+                    </div>
+                    <div>
+                        <label for="email"
+                            class="text-[14px] font-medium text-[#262626]
+                                                     min-[1024px]:text-[16px] 
+                                                     min-[1700px]:text-[18px]">Email</label>
+                        <input type="email" id="email" placeholder="Enter your Email"
+                            class="h-[61px] w-full min-w-0 rounded-[8px] border border-[#F1F1F3] bg-[#FCFCFD] px-[19px] text-[14px] text-[#262626] placeholder:text-[#656567]
+                                      min-[1024px]:h-[64px] min-[1024px]:text-[16px] 
+                                      min-[1700px]:h-[75px] min-[1700px]:rounded-[10px] min-[1700px]:px-[23px] min-[1700px]:text-[18px]">
+                    </div>
+                    <div>
+                        <label for="password"
+                            class="text-[14px] font-medium text-[#262626]
+                                                     min-[1024px]:text-[16px] 
+                                                     min-[1700px]:text-[18px]">Password</label>
+                        <div class="relative">
+                            <input type="password" id="password" placeholder="Enter your Password"
+                                class="h-[61px] w-full min-w-0 rounded-[8px] border border-[#F1F1F3] bg-[#FCFCFD] px-[19px] text-[14px] text-[#262626] placeholder:text-[#656567]
+                                          min-[1024px]:h-[64px] min-[1024px]:text-[16px] 
+                                          min-[1700px]:h-[75px] min-[1700px]:rounded-[10px] min-[1700px]:px-[23px] min-[1700px]:text-[18px]">
+                            <span aria-hidden="true"
+                                class="pointer-events-none absolute inset-y-0 right-5 flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" />
+                                    <circle cx="12" cy="12" r="3" />
+                                </svg>
+                            </span>
+                        </div>
+                        <div class="flex items-center gap-[10px] mt-[15px]">
+                            <input type="checkbox" id="checkbox">
+                            <label for="checkbox">I agree with Terms of Use and Privacy Policy</label>
+                        </div>
+                    </div>
+                    <button type="submit"
+                        class="w-full bg-[#FF9500] text-white rounded-[8px] min-h-[50px] mt-[15px]">Sign Up
+                    </button>
+                </form>
+                <div class="flex items-center gap-3">
+                    <div class="h-px flex-1 bg-[#F7F7F8]">
+                    </div>
+                    <div>
+                        <span class="text-[#656567]">OR</span>
+                    </div>
+                    <div class="h-px flex-1 bg-[#F7F7F8]">
+                    </div>
+                </div>
+                <button type="button"
+                    class="w-full flex items-center justify-center bg-[#F7F7F8] min-h-[50px] rounded-[8px] gap-3">
+                    <img src="./images/google.png" alt="" class="w-5 h-auto">
+                    Sign Up with Google
+                </button>
+                <p class="text-center">Already have an account? <a href="./login.html" class="underline">Login.</a></p>
+            </section>
+            <section class="grid min-w-0 min-[1024px]:order-first gap-[60px]">
+                <div class="grid gap-[10px] min-[1024px]:gap-1">
+                    <h2 class="font-medium text-[#262626] min-[1024px]:text-[30px]">Students
+                        Testimonials</h2>
+                    <p class="text-[#59595A] min-[1024px]:text-[16px]">Lorem ipsum dolor sit
+                        amet consectetur adipisicing elit. Voluptatem laboriosam minima accusantium dolor mollitia! Ad
+                        ex, pariatur</p>
+                </div>
+                <div class="grid gap-[24px]">
+                    <div class="bg-white rounded-[8px]">
+                        <div class="p-10 text-[16px] text-[#4C4C4D]">
+                            The web design course provided a solid foundation for me. The instructors were knowledgeable
+                            and supportive, and the interactive learning environment was engaging. I highly recommend
+                            it!
+                        </div>
+                        <div class="flex items-center justify-between px-10 py-6 bg-[#FCFCFD]">
+                            <div class="flex items-center gap-2">
+                                <img src="./images/sarah-l.png" width="50" height="50" alt=""
+                                    class="shrink-0 rounded-[6px] object-cover">
+                                <h3>Sarah L</h3>
+                            </div>
+                            <div>
+                                <button>Read Full Story</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex justify-end gap-[15px]">
+                        <button type="button" aria-label="Previous testimonial" class="bg-white p-[12px] rounded-[8px]">
+                            <img src="./images/testimonial-arrow-left.svg" width="30" height="30" alt="">
+                        </button>
+                        <button type="button" aria-label="Next testimonial" class="bg-white p-[12px] rounded-[8px]">
+                            <img src="./images/testimonial-arrow-left.svg" width="30" height="30" alt="" class="-scale-x-100">
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+
+    <footer class="grid grid-cols-[minmax(0,1fr)] justify-center gap-5 bg-white px-5 pt-[50px] pb-6 font-[family-name:Be_Vietnam_Pro] text-[#262626]
+                   min-[1024px]:grid-cols-[minmax(0,1278px)] min-[1024px]:gap-[30px] min-[1024px]:px-[min(5.56vw,80px)] min-[1024px]:pt-[60px] min-[1024px]:pb-5
+                   min-[1700px]:grid-cols-[minmax(0,1596px)] min-[1700px]:gap-[50px] min-[1700px]:px-[min(8.4375vw,162px)] min-[1700px]:pt-[100px] min-[1700px]:pb-[30px]">
+        <div class="flex flex-col gap-6 min-[1024px]:flex-row min-[1024px]:justify-between">
+            <div class="grid min-w-0 gap-[30px] min-[1024px]:w-[304px] min-[1024px]:shrink-0 min-[1700px]:gap-10">
+                <span>
+                    <svg width="54" height="54" viewBox="0 0 54 54" fill="none" xmlns="http://www.w3.org/2000/svg"
+                         class="size-11 min-[1700px]:size-[54px]" aria-hidden="true">
+                        <rect width="54" height="54" rx="8" fill="#FF9500" />
+                        <path d="M11.168 43.6667L22.0013 32.8334H32.8346V22.0001L43.668 32.8334L32.8346 43.6667H11.168Z"
+                            fill="white" />
+                        <path d="M11.168 22.0001L22.0013 32.8334V22.0001H32.8346L43.668 11.1667H22.0013L11.168 22.0001Z"
+                            fill="white" />
+                    </svg>
+                </span>
+                <ul class="grid gap-3 text-[15px] [&_svg]:shrink-0
+                           min-[1024px]:gap-[14px] min-[1024px]:text-[16px] min-[1700px]:gap-5 min-[1700px]:text-[18px]">
+                    <li class="flex items-center gap-1.5 min-[1024px]:gap-1"> <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M1.5 8.6691V17.25C1.5 18.9069 2.84315 20.25 4.5 20.25H19.5C21.1569 20.25 22.5 18.9069 22.5 17.25V8.6691L13.5723 14.1631C12.6081 14.7564 11.3919 14.7564 10.4277 14.1631L1.5 8.6691Z"
+                                fill="#262626" />
+                            <path
+                                d="M22.5 6.90783V6.75C22.5 5.09315 21.1569 3.75 19.5 3.75H4.5C2.84315 3.75 1.5 5.09315 1.5 6.75V6.90783L11.2139 12.8856C11.696 13.1823 12.304 13.1823 12.7861 12.8856L22.5 6.90783Z"
+                                fill="#262626" />
+                        </svg>
+                        hello@skillbridge.com</li>
+                    <li class="flex items-center gap-1.5 min-[1024px]:gap-1"> <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M1.5 4.5C1.5 2.84315 2.84315 1.5 4.5 1.5H5.87163C6.732 1.5 7.48197 2.08556 7.69064 2.92025L8.79644 7.34343C8.97941 8.0753 8.70594 8.84555 8.10242 9.29818L6.8088 10.2684C6.67447 10.3691 6.64527 10.5167 6.683 10.6197C7.81851 13.7195 10.2805 16.1815 13.3803 17.317C13.4833 17.3547 13.6309 17.3255 13.7316 17.1912L14.7018 15.8976C15.1545 15.2941 15.9247 15.0206 16.6566 15.2036L21.0798 16.3094C21.9144 16.518 22.5 17.268 22.5 18.1284V19.5C22.5 21.1569 21.1569 22.5 19.5 22.5H17.25C8.55151 22.5 1.5 15.4485 1.5 6.75V4.5Z"
+                                fill-rule="evenodd" clip-rule="evenodd" fill="#262626" />
+                        </svg>
+                        +91 91813 23 2309</li>
+                    <li class="flex items-center gap-1.5 min-[1024px]:gap-1"> <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M11.5397 22.351C11.57 22.3685 11.5937 22.3821 11.6105 22.3915L11.6384 22.4071C11.8613 22.5294 12.1378 22.5285 12.3608 22.4075L12.3895 22.3915C12.4063 22.3821 12.43 22.3685 12.4603 22.351C12.5207 22.316 12.607 22.265 12.7155 22.1982C12.9325 22.0646 13.2388 21.8676 13.6046 21.6091C14.3351 21.0931 15.3097 20.3274 16.2865 19.3273C18.2307 17.3368 20.25 14.3462 20.25 10.5C20.25 5.94365 16.5563 2.25 12 2.25C7.44365 2.25 3.75 5.94365 3.75 10.5C3.75 14.3462 5.76932 17.3368 7.71346 19.3273C8.69025 20.3274 9.66491 21.0931 10.3954 21.6091C10.7612 21.8676 11.0675 22.0646 11.2845 22.1982C11.393 22.265 11.4793 22.316 11.5397 22.351ZM12 13.5C13.6569 13.5 15 12.1569 15 10.5C15 8.84315 13.6569 7.5 12 7.5C10.3431 7.5 9 8.84315 9 10.5C9 12.1569 10.3431 13.5 12 13.5Z"
+                                fill-rule="evenodd" clip-rule="evenodd" fill="#262626" />
+                        </svg>
+                        Somewhere in the World</li>
+                </ul>
+            </div>
+
+            <div class="grid min-w-0 grid-cols-[minmax(0,128px)_minmax(0,1fr)] items-start gap-x-[30px] gap-y-6
+                        min-[1024px]:max-w-[737px] min-[1024px]:flex-1 min-[1024px]:grid-cols-3 min-[1024px]:gap-x-6
+                        min-[1700px]:max-w-[51%] min-[1700px]:gap-x-[30px]">
+                <div class="grid gap-2.5 min-[1700px]:gap-[14px]">
+                    <h3 class="text-[18px] font-semibold min-[1700px]:text-[20px]">Home</h3>
+                    <ul class="grid gap-1 text-[14px] text-[#59595A] min-[1024px]:gap-2 min-[1024px]:text-[16px] min-[1700px]:text-[18px]">
+                        <li>Benefits</li>
+                        <li>Our Courses</li>
+                        <li>Our Testimonials</li>
+                        <li>Our FAQ</li>
+                    </ul>
+                </div>
+                <div class="grid gap-2.5 min-[1700px]:gap-[14px]">
+                    <h3 class="text-[18px] font-semibold min-[1700px]:text-[20px]">About Us</h3>
+                    <ul class="grid gap-1 text-[14px] text-[#59595A] min-[1024px]:gap-2 min-[1024px]:text-[16px] min-[1700px]:text-[18px]">
+                        <li>Company</li>
+                        <li>Achievements</li>
+                        <li>Our Goals</li>
+                    </ul>
+                </div>
+                <div class="col-span-2 grid gap-2.5 min-[1024px]:col-span-1 min-[1024px]:gap-[14px]">
+                    <h3 class="text-[18px] font-semibold min-[1700px]:text-[20px]">Social Profiles</h3>
+                    <div class="flex gap-[14px] [&_svg]:size-11 min-[1700px]:[&_svg]:size-[52px]">
+                        <span>
+                            <svg width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="0.5" y="0.5" width="51" height="51" rx="7.5" fill="#F7F7F8" />
+                                <rect x="0.5" y="0.5" width="51" height="51" rx="7.5" stroke="#F1F1F3" />
+                                <g clip-path="url(#clip0_922_51356)">
+                                    <path
+                                        d="M38 26C38 19.3726 32.6274 14 26 14C19.3726 14 14 19.3726 14 26C14 31.9895 18.3882 36.954 24.125 37.8542V29.4687H21.0781V26H24.125V23.3562C24.125 20.3488 25.9166 18.6875 28.6576 18.6875C29.9701 18.6875 31.3438 18.9219 31.3438 18.9219V21.875H29.8306C28.34 21.875 27.875 22.8001 27.875 23.75V26H31.2031L30.6711 29.4687H27.875V37.8542C33.6118 36.954 38 31.9895 38 26Z"
+                                        fill="#333333" />
+                                </g>
+                                <defs>
+                                    <clipPath id="clip0_922_51356">
+                                        <rect width="24" height="24" fill="white" transform="translate(14 14)" />
+                                    </clipPath>
+                                </defs>
+                            </svg>
+
+                        </span>
+                        <span>
+                            <svg width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="0.5" y="0.5" width="51" height="51" rx="7.5" fill="#F7F7F8" />
+                                <rect x="0.5" y="0.5" width="51" height="51" rx="7.5" stroke="#F1F1F3" />
+                                <path
+                                    d="M21.5502 35.75C30.6045 35.75 35.5583 28.2467 35.5583 21.7419C35.5583 21.5309 35.5536 21.3153 35.5442 21.1044C36.5079 20.4075 37.3395 19.5443 38 18.5553C37.1025 18.9546 36.1496 19.2154 35.1739 19.3287C36.2013 18.7129 36.9705 17.7455 37.3391 16.6058C36.3726 17.1786 35.3156 17.5826 34.2134 17.8006C33.4708 17.0116 32.489 16.4891 31.4197 16.3141C30.3504 16.139 29.2532 16.3211 28.2977 16.8321C27.3423 17.3431 26.5818 18.1547 26.1338 19.1413C25.6859 20.1279 25.5754 21.2346 25.8195 22.2903C23.8625 22.1921 21.9479 21.6837 20.2 20.7981C18.452 19.9125 16.9097 18.6694 15.673 17.1495C15.0444 18.2332 14.8521 19.5156 15.135 20.7361C15.418 21.9565 16.1551 23.0234 17.1964 23.72C16.4146 23.6952 15.65 23.4847 14.9656 23.1059V23.1669C14.9649 24.3041 15.3581 25.4066 16.0783 26.2868C16.7985 27.167 17.8013 27.7706 18.9162 27.995C18.1921 28.1931 17.432 28.222 16.6948 28.0794C17.0095 29.0574 17.6216 29.9129 18.4458 30.5263C19.27 31.1398 20.2651 31.4806 21.2923 31.5012C19.5484 32.8711 17.3942 33.6141 15.1766 33.6106C14.7833 33.61 14.3904 33.5859 14 33.5384C16.2529 34.9837 18.8735 35.7514 21.5502 35.75Z"
+                                    fill="#333333" />
+                            </svg>
+
+                        </span>
+                        <span>
+                            <svg width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="0.5" y="0.5" width="51" height="51" rx="7.5" fill="#F7F7F8" />
+                                <rect x="0.5" y="0.5" width="51" height="51" rx="7.5" stroke="#F1F1F3" />
+                                <g clip-path="url(#clip0_922_51362)">
+                                    <path
+                                        d="M36.2234 14H15.7719C14.7922 14 14 14.7734 14 15.7297V36.2656C14 37.2219 14.7922 38 15.7719 38H36.2234C37.2031 38 38 37.2219 38 36.2703V15.7297C38 14.7734 37.2031 14 36.2234 14ZM21.1203 34.4516H17.5578V22.9953H21.1203V34.4516ZM19.3391 21.4344C18.1953 21.4344 17.2719 20.5109 17.2719 19.3719C17.2719 18.2328 18.1953 17.3094 19.3391 17.3094C20.4781 17.3094 21.4016 18.2328 21.4016 19.3719C21.4016 20.5062 20.4781 21.4344 19.3391 21.4344ZM34.4516 34.4516H30.8937V28.8828C30.8937 27.5562 30.8703 25.8453 29.0422 25.8453C27.1906 25.8453 26.9094 27.2937 26.9094 28.7891V34.4516H23.3563V22.9953H26.7687V24.5609H26.8156C27.2891 23.6609 28.4516 22.7094 30.1813 22.7094C33.7859 22.7094 34.4516 25.0813 34.4516 28.1656V34.4516V34.4516Z"
+                                        fill="#333333" />
+                                </g>
+                                <defs>
+                                    <clipPath id="clip0_922_51362">
+                                        <rect width="24" height="24" fill="white" transform="translate(14 14)" />
+                                    </clipPath>
+                                </defs>
+                            </svg>
+
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr class="border-[#F1F1F3]">
+        <p class="text-center text-[14px] text-[#656567] min-[1700px]:text-[18px]">© 2023 Skillbridge. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
