@@ -11,10 +11,10 @@
 </head>
 
 <body class="bg-[#F7F7F8]">
-    <header class="pt-5 px-5 bg-[#F7F7F8] mb-[50px] font-[family-name:Be_Vietnam_Pro]">
-        <a href="#" class="flex justify-center items-center bg-[#FF9500] text-white gap-[28px] h-[40px] rounded-[8px]">
+    <header class="pt-4 px-4 bg-[#F7F7F8] font-[family-name:Be_Vietnam_Pro] min-[1024px]:pt-5 min-[1024px]:px-5 min-[1024px]:mb-[50px]">
+        <a href="#" class="flex justify-center items-center bg-[#FF9500] text-white gap-2 min-h-[40px] px-2 py-2 text-[12px] rounded-[8px] min-[1024px]:gap-[28px] min-[1024px]:h-[40px] min-[1024px]:p-0 min-[1024px]:text-[16px]">
             <h3>Free Courses 🌟 Sale Ends Soon, Get It Now</h3>
-            <span>
+            <span class="shrink-0">
                 <svg width="17" height="15" viewBox="0 0 17 15" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <path
                         d="M-3.14722e-07 7.20002C-3.36449e-07 6.70297 0.402943 6.30002 0.9 6.30002L13.6655 6.30002L8.6762 1.54877C8.31791 1.20426 8.30674 0.634519 8.65125 0.276225C8.99576 -0.0820698 9.5655 -0.0932412 9.9238 0.251273L16.5238 6.55127C16.7003 6.72096 16.8 6.95521 16.8 7.20002C16.8 7.44484 16.7003 7.67909 16.5238 7.84877L9.9238 14.1488C9.5655 14.4933 8.99576 14.4821 8.65125 14.1238C8.30674 13.7655 8.31791 13.1958 8.6762 12.8513L13.6655 8.10002L0.9 8.10002C0.402943 8.10002 -2.92995e-07 7.69708 -3.14722e-07 7.20002Z"
@@ -24,11 +24,11 @@
             </span>
         </a>
 
-        <div class="flex gap-[15px] mt-[30px] justify-between items-center">
+        <div class="flex gap-[15px] mt-4 justify-between items-center min-[1024px]:mt-[30px]">
             <div class="flex gap-[30px] min-[1024px]:ml-[80px] items-center">
                 <div>
                     <a href="./home.html" class="shrink-0" aria-label="Home">
-                        <svg width="54" height="54" viewBox="0 0 54 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <svg class="size-11 min-[1024px]:size-[54px]" width="54" height="54" viewBox="0 0 54 54" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <rect width="54" height="54" rx="8" fill="#FF9500" />
                             <path
                                 d="M11.168 43.6667L22.0013 32.8334H32.8346V22.0001L43.668 32.8334L32.8346 43.6667H11.168Z"
@@ -41,49 +41,60 @@
                 </div>
                 <ul class="hidden min-[1024px]:flex gap-[20px] text-[14px]">
                     <li><a href="./home.html" aria-current="page">Home</a></li>
-                    <li><a href="#">Courses</a></li>
-                    <li><a href="#">About Us</a></li>
+                    <li><a href="./home.html#courses">Courses</a></li>
+                    <li><a href="./about-us.html">About Us</a></li>
                     <li><a href="./pricing.html">Pricing</a></li>
-                    <li><a href="#">Contact</a></li>
+                    <li><a href="./home.html#contact">Contact</a></li>
                 </ul>
             </div>
-            <div class="flex gap-[15px] min-[1024px]:mr-[80px]">
+            <div class="flex items-center gap-3 text-[14px] min-[1024px]:gap-[15px] min-[1024px]:text-[16px] min-[1024px]:mr-[80px]">
                 <a href="./signup.html" class="flex items-center">Sign Up</a>
                 <a href="./login.html"
-                    class="flex items-center justify-center w-[100px] h-[45px] bg-[#FF9500] text-white rounded-[8px]">Login</a>
+                    class="flex items-center justify-center px-6 h-[45px] bg-[#FF9500] text-white rounded-[8px] min-[1024px]:w-[100px] min-[1024px]:px-0">Login</a>
+                <details class="relative min-[1024px]:hidden">
+                    <summary class="flex size-11 cursor-pointer list-none items-center justify-center text-[28px]" aria-label="Open navigation menu">☰</summary>
+                    <div class="absolute right-0 top-full z-20 mt-2 flex w-48 flex-col gap-4 rounded-lg border border-[#F1F1F3] bg-white p-5">
+                        <a href="./home.html" aria-current="page">Home</a>
+                        <a href="./home.html#courses">Courses</a>
+                        <a href="./about-us.html">About Us</a>
+                        <a href="./pricing.html">Pricing</a>
+                        <a href="./home.html#contact">Contact</a>
+                    </div>
+                </details>
             </div>
         </div>
 
     </header>
 
 
-    <main class="bg-[#F7F7F8] py-8 font-[family-name:Be_Vietnam_Pro]">
+    <main class="bg-[#F7F7F8] py-[50px] font-[family-name:Be_Vietnam_Pro] min-[1024px]:py-8">
         <div class="flex flex-col justify-center items-center gap-[15px]">
-            <div class="flex bg-white rounded-[8px] px-3 py-3 gap-[9px]">
-                <svg width="62" height="62" viewBox="0 0 62 62" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <div class="mx-4 flex items-center bg-white rounded-[8px] p-[10px] gap-[9px] min-[1024px]:mx-0 min-[1024px]:items-stretch min-[1024px]:p-3">
+                <svg class="size-10 shrink-0 min-[1024px]:size-[62px]" width="62" height="62" viewBox="0 0 62 62" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <rect width="62" height="62" rx="6" fill="#FFF4E6" />
                     <path
                         d="M34.7049 16.2595C35.1317 16.4974 35.3411 16.9957 35.2126 17.4671L32.3911 27.8125H42.6875C43.1106 27.8125 43.4934 28.0635 43.662 28.4516C43.8306 28.8396 43.7529 29.2907 43.4643 29.6L28.5893 45.5375C28.2559 45.8947 27.7219 45.9785 27.2951 45.7406C26.8684 45.5026 26.6589 45.0044 26.7875 44.533L29.6089 34.1875H19.3125C18.8894 34.1875 18.5067 33.9365 18.3381 33.5485C18.1694 33.1605 18.2471 32.7094 18.5358 32.4001L33.4108 16.4626C33.7442 16.1054 34.2782 16.0216 34.7049 16.2595Z"
                         fill-rule="evenodd" clip-rule="evenodd" fill="#262626" />
                 </svg>
 
-                <h2 class="text-[36px] font-semibold">
+                <h2 class="text-[16px] font-semibold min-[1024px]:text-[36px]">
                     <span class=" text-[#FF9500]">Unlock</span> Your Creative Potential
                 </h2>
             </div>
 
-            <div class="flex flex-col justify-center items-center">
-                <p class="text-[28px]">with Online Design and Development Courses.</p>
-                <p class="text-[16px]">Learn from Industry Experts and Enhance Your Skills.</p>
+            <div class="flex flex-col justify-center items-center gap-[6px] px-6 text-center min-[1024px]:gap-0 min-[1024px]:px-0 min-[1024px]:text-left">
+                <p class="text-[24px] min-[1024px]:text-[28px]">with Online Design and Development Courses.</p>
+                <p class="text-[14px] min-[1024px]:text-[16px]">Learn from Industry Experts and Enhance Your Skills.</p>
             </div>
 
-            <div class="flex gap-[12px] mt-[25px]">
+            <div class="flex gap-[12px] mt-[25px] text-[14px] min-[1024px]:text-[16px]">
                 <a href="#" class="bg-[#FF9500] text-white rounded-[8px] px-3 py-3">Explore Courses</a>
-                <a href="#" class="bg-white text-black rounded-[8px] px-3 py-3">View Pricing</a>
+                <a href="./pricing.html" class="bg-white text-black rounded-[8px] px-3 py-3">View Pricing</a>
             </div>
 
-            <div class=" mt-[30px]">
-                <svg width="1279" height="116" viewBox="0 0 1279 116" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <div class="mt-[30px] w-11/12 max-w-[1279px]">
+                <div class="overflow-x-auto rounded-lg" tabindex="0" aria-label="Partner brands, scroll horizontally">
+                <svg class="h-auto w-[760px] max-w-none min-[1024px]:w-full" width="1279" height="116" viewBox="0 0 1279 116" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <rect x="0.5" y="0.5" width="1278" height="115" rx="7.5" fill="#FCFCFD" />
                     <rect x="0.5" y="0.5" width="1278" height="115" rx="7.5" stroke="#F1F1F3" />
                     <g clip-path="url(#clip0_922_51474)">
@@ -209,6 +220,7 @@
                         </clipPath>
                     </defs>
                 </svg>
+                </div>
 
                 <div class="flex justify-center mt-[50px]">
                     <img class="w-full h-auto" src="./images/home_img.png" alt="home_img_1">
@@ -216,18 +228,18 @@
             </div>
         </div>
 
-        <div class="mt-[30px] px-8 py-3 flex flex-col gap-[10px]">
-            <h2 class="font-semibold text-[36px]">Benefits</h2>
-            <p class="text-[15px] text-[#59595A]">Lorem ipsum dolor sit amet consectetur. Tempus tincidunt etiam eget
+        <div class="mt-[50px] px-4 py-3 flex flex-col gap-[10px] min-[1024px]:mt-[30px] min-[1024px]:px-8">
+            <h2 class="font-semibold text-[28px] min-[1024px]:text-[36px]">Benefits</h2>
+            <p class="text-[14px] text-[#59595A] min-[1024px]:text-[15px]">Lorem ipsum dolor sit amet consectetur. Tempus tincidunt etiam eget
                 elit id imperdiet et. Cras eu sit dignissim lorem nibh et. Ac cum eget habitasse in velit fringilla
                 feugiat senectus in.</p>
         </div>
 
-        <div class="mt-[30px] grid grid-cols-1 ml-[35px] gap-4 min-[1024px]:grid-cols-3">
-            <div class="bg-white rounded-[8px] justify-center items-center px-5 py-5">
-                <h2 class="text-[34px] font-semibold flex justify-end">01</h2>
-                <h3 class="font-semibold">Flexible Learning Schedule</h3>
-                <p class="text-[#59595A]">Fit your coursework around your existing commitments and obligations.</p>
+        <div class="mx-4 mt-[30px] grid grid-cols-1 gap-4 min-[1024px]:mx-0 min-[1024px]:ml-[35px] min-[1024px]:grid-cols-3">
+            <div class="flex flex-col gap-4 bg-white rounded-[8px] p-[30px] min-[1024px]:block min-[1024px]:px-5 min-[1024px]:py-5">
+                <h2 class="text-[50px] font-semibold flex justify-end min-[1024px]:text-[34px]">01</h2>
+                <h3 class="text-[20px] font-semibold min-[1024px]:text-[16px]">Flexible Learning Schedule</h3>
+                <p class="text-[14px] text-[#59595A] min-[1024px]:text-[16px]">Fit your coursework around your existing commitments and obligations.</p>
                 <div class="flex justify-end">
                     <a href="#">
                         <svg class="min-[1700px]:size-[74px] size-14" width="74" height="74" viewBox="0 0 74 74"
@@ -242,10 +254,10 @@
 
                 </div>
             </div>
-            <div class="bg-white rounded-[8px] justify-center items-center px-5 py-5">
-                <h2 class="text-[34px] font-semibold flex justify-end">02</h2>
-                <h3 class="font-semibold">Expert Instruction</h3>
-                <p class="text-[#59595A]">Learn from industry experts who have hands-on experience in design and development.</p>
+            <div class="flex flex-col gap-4 bg-white rounded-[8px] p-[30px] min-[1024px]:block min-[1024px]:px-5 min-[1024px]:py-5">
+                <h2 class="text-[50px] font-semibold flex justify-end min-[1024px]:text-[34px]">02</h2>
+                <h3 class="text-[20px] font-semibold min-[1024px]:text-[16px]">Expert Instruction</h3>
+                <p class="text-[14px] text-[#59595A] min-[1024px]:text-[16px]">Learn from industry experts who have hands-on experience in design and development.</p>
                 <div class="flex justify-end">
                     <a href="#" aria-label="Learn more about Expert Instruction">
                         <svg class="min-[1700px]:size-[74px] size-14" width="74" height="74" viewBox="0 0 74 74"
@@ -260,10 +272,10 @@
 
                 </div>
             </div>
-            <div class="bg-white rounded-[8px] justify-center items-center px-5 py-5">
-                <h2 class="text-[34px] font-semibold flex justify-end">03</h2>
-                <h3 class="font-semibold">Diverse Course Offerings</h3>
-                <p class="text-[#59595A]">Explore a wide range of design and development courses covering various topics.</p>
+            <div class="flex flex-col gap-4 bg-white rounded-[8px] p-[30px] min-[1024px]:block min-[1024px]:px-5 min-[1024px]:py-5">
+                <h2 class="text-[50px] font-semibold flex justify-end min-[1024px]:text-[34px]">03</h2>
+                <h3 class="text-[20px] font-semibold min-[1024px]:text-[16px]">Diverse Course Offerings</h3>
+                <p class="text-[14px] text-[#59595A] min-[1024px]:text-[16px]">Explore a wide range of design and development courses covering various topics.</p>
                 <div class="flex justify-end">
                     <a href="#" aria-label="Learn more about Diverse Course Offerings">
                         <svg class="min-[1700px]:size-[74px] size-14" width="74" height="74" viewBox="0 0 74 74"
@@ -278,10 +290,10 @@
 
                 </div>
             </div>
-            <div class="bg-white rounded-[8px] justify-center items-center px-5 py-5">
-                <h2 class="text-[34px] font-semibold flex justify-end">04</h2>
-                <h3 class="font-semibold">Updated Curriculum</h3>
-                <p class="text-[#59595A]">Access courses with up-to-date content reflecting the latest trends and industry practices.</p>
+            <div class="flex flex-col gap-4 bg-white rounded-[8px] p-[30px] min-[1024px]:block min-[1024px]:px-5 min-[1024px]:py-5">
+                <h2 class="text-[50px] font-semibold flex justify-end min-[1024px]:text-[34px]">04</h2>
+                <h3 class="text-[20px] font-semibold min-[1024px]:text-[16px]">Updated Curriculum</h3>
+                <p class="text-[14px] text-[#59595A] min-[1024px]:text-[16px]">Access courses with up-to-date content reflecting the latest trends and industry practices.</p>
                 <div class="flex justify-end">
                     <a href="#" aria-label="Learn more about Updated Curriculum">
                         <svg class="min-[1700px]:size-[74px] size-14" width="74" height="74" viewBox="0 0 74 74"
@@ -296,10 +308,10 @@
 
                 </div>
             </div>
-            <div class="bg-white rounded-[8px] justify-center items-center px-5 py-5">
-                <h2 class="text-[34px] font-semibold flex justify-end">05</h2>
-                <h3 class="font-semibold">Practical Projects and Assignments</h3>
-                <p class="text-[#59595A]">Develop a portfolio showcasing your skills and abilities to potential employers.</p>
+            <div class="flex flex-col gap-4 bg-white rounded-[8px] p-[30px] min-[1024px]:block min-[1024px]:px-5 min-[1024px]:py-5">
+                <h2 class="text-[50px] font-semibold flex justify-end min-[1024px]:text-[34px]">05</h2>
+                <h3 class="text-[20px] font-semibold min-[1024px]:text-[16px]">Practical Projects and Assignments</h3>
+                <p class="text-[14px] text-[#59595A] min-[1024px]:text-[16px]">Develop a portfolio showcasing your skills and abilities to potential employers.</p>
                 <div class="flex justify-end">
                     <a href="#" aria-label="Learn more about Practical Projects and Assignments">
                         <svg class="min-[1700px]:size-[74px] size-14" width="74" height="74" viewBox="0 0 74 74"
@@ -314,10 +326,10 @@
 
                 </div>
             </div>
-            <div class="bg-white rounded-[8px] justify-center items-center px-5 py-5">
-                <h2 class="text-[34px] font-semibold flex justify-end">06</h2>
-                <h3 class="font-semibold">Interactive Learning Environment</h3>
-                <p class="text-[#59595A]">Collaborate with fellow learners, exchanging ideas and feedback to enhance your understanding.</p>
+            <div class="flex flex-col gap-4 bg-white rounded-[8px] p-[30px] min-[1024px]:block min-[1024px]:px-5 min-[1024px]:py-5">
+                <h2 class="text-[50px] font-semibold flex justify-end min-[1024px]:text-[34px]">06</h2>
+                <h3 class="text-[20px] font-semibold min-[1024px]:text-[16px]">Interactive Learning Environment</h3>
+                <p class="text-[14px] text-[#59595A] min-[1024px]:text-[16px]">Collaborate with fellow learners, exchanging ideas and feedback to enhance your understanding.</p>
                 <div class="flex justify-end">
                     <a href="#" aria-label="Learn more about Interactive Learning Environment">
                         <svg class="min-[1700px]:size-[74px] size-14" width="74" height="74" viewBox="0 0 74 74"
@@ -777,13 +789,13 @@
     </main>
 
 
-    <footer
+    <footer id="contact"
         class="grid grid-cols-[minmax(0,1fr)] justify-center gap-5 bg-white px-5 pt-[50px] pb-6 font-[family-name:Be_Vietnam_Pro] text-[#262626]
                    min-[1024px]:grid-cols-[minmax(0,1278px)] min-[1024px]:gap-[30px] min-[1024px]:px-[min(5.56vw,80px)] min-[1024px]:pt-[60px] min-[1024px]:pb-5
                    min-[1700px]:grid-cols-[minmax(0,1596px)] min-[1700px]:gap-[50px] min-[1700px]:px-[min(8.4375vw,162px)] min-[1700px]:pt-[100px] min-[1700px]:pb-[30px]">
         <div class="flex flex-col gap-6 min-[1024px]:flex-row min-[1024px]:justify-between">
             <div class="grid min-w-0 gap-[30px] min-[1024px]:w-[304px] min-[1024px]:shrink-0 min-[1700px]:gap-10">
-                <span>
+                <a href="./home.html" class="w-fit" aria-label="Home">
                     <svg width="54" height="54" viewBox="0 0 54 54" fill="none" xmlns="http://www.w3.org/2000/svg"
                         class="size-11 min-[1700px]:size-[54px]" aria-hidden="true">
                         <rect width="54" height="54" rx="8" fill="#FF9500" />
@@ -792,7 +804,7 @@
                         <path d="M11.168 22.0001L22.0013 32.8334V22.0001H32.8346L43.668 11.1667H22.0013L11.168 22.0001Z"
                             fill="white" />
                     </svg>
-                </span>
+                </a>
                 <ul
                     class="grid gap-3 text-[15px] [&_svg]:shrink-0
                            min-[1024px]:gap-[14px] min-[1024px]:text-[16px] min-[1700px]:gap-5 min-[1700px]:text-[18px]">
