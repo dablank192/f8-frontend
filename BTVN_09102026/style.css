@@ -240,3 +240,92 @@ body{
     width: 100%;
     display: block;
 }
+
+@media (max-width: 1280px){
+    .main{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .main > *{
+        min-height: 0;
+    }
+
+    .project-heading,
+    .project-team{
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+}
+
+@media (max-width: 600px){
+    .header{
+        padding: 16px;
+    }
+
+    .our-work{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 24px;
+    }
+
+    .our-work h1{
+        font-size: 28px;
+    }
+
+    .all-works .arrow{
+        width: 44px;
+        height: 44px;
+        font-size: 24px;
+    }
+
+    .main{
+        margin: 16px;
+        padding: 12px;
+        gap: 16px;
+    }
+
+    .project-info,
+    .project-tech,
+    .project-team{
+        padding: 16px;
+    }
+
+    .project-heading{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .project-name{
+        gap: 10px;
+    }
+
+    .project-name h2{
+        font-size: 16px;
+    }
+
+    .project-meta,
+    .project-desc{
+        margin-top: 24px;
+    }
+
+    .project-tag{
+        flex-wrap: wrap;
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .project-team{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .team-list{
+        flex-wrap: wrap;
+    }
+
+    .project-extra{
+        gap: 16px;
+    }
+}
